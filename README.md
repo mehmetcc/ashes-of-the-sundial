@@ -2,7 +2,7 @@
 
 A semi-modern HD-2D tactical turn-based RPG built with **Vite + React + TypeScript + HTML5 Canvas 2D + Web Audio API**.
 
-**Play Online:** https://mehmetcc.github.io/ashes-of-the-sundial/
+**Play Online:** https://mehmetcan.io/ashes-of-the-sundial/
 
 ## Features
 - **8-Chapter Main Story (~2+ Hours)** across **14 handcrafted interconnected regions & dungeons** (*Oakhaven*, *Whispering Meadows*, *Sunlit Ruins*, *Millbrook Crossing*, *Cinderfall Quarry*, *Crucible Depths*, *Frostveil Pass*, *Glacier Sanctum*, *Drowned Mire*, *Tideworn Catacombs*, *Ashen Wastes*, *Obsidian Vault*, *Glass Spire*, *Sundial Crown*).
